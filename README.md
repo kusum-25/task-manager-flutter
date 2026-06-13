@@ -1,16 +1,36 @@
-# task_manager_app
+# Task Manager Flutter App
 
-A new Flutter project.
+A simple Task Manager application built using Flutter and Dart.
+
+## Features
+- Add Tasks
+- Edit Tasks
+- Delete Tasks
+- Mark Tasks as Completed
+- Save Tasks Locally using Shared Preferences
+- Dark Mode
+- Task Categories
+
+## Tech Stack
+- Flutter
+- Dart
+- Shared Preferences
+- Material Design
+
+## Future Enhancements
+- Due Dates
+- Notifications
+- Search and Filter Tasks
+- Firebase Authentication
+- Cloud Sync
 
 ## Getting Started
+```bash
+flutter pub get
+flutter run
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Author
+Kusum Madari
+```bash
+flutter pub get
+flutter run
