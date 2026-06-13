@@ -31,6 +31,3 @@ flutter run
 
 ## Author
 Kusum Madari
-```bash
-flutter pub get
-flutter run
